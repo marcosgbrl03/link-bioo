@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Finanças Pro</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(135deg,#081a35,#0b2e59,#123d7a);
+
+color:#fff;
+
+overflow-x:hidden;
+
+}
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(10,15,35,.65);
+
+backdrop-filter:blur(18px);
+
+z-index:999;
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.logo{
+
+font-size:28px;
+
+font-weight:800;
+
+}
+
+.logo span{
+
+color:#44d9ff;
+
+}
+
+header nav a{
+
+color:white;
+
+text-decoration:none;
+
+margin-left:35px;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+header nav a:hover{
+
+color:#44d9ff;
+
+}
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:130px 8% 60px;
+
+}
+
+.hero-content{
+
+max-width:850px;
+
+text-align:center;
+
+}
+
+.status{
+
+display:inline-block;
+
+padding:10px 22px;
+
+background:rgba(68,217,255,.15);
+
+border:1px solid rgba(68,217,255,.35);
+
+border-radius:50px;
+
+color:#44d9ff;
+
+font-weight:600;
+
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-size:72px;
+
+line-height:1.1;
+
+margin-bottom:25px;
+
+}
+
+.hero h1 span{
+
+color:#44d9ff;
+
+}
+
+.hero p{
+
+font-size:21px;
+
+line-height:1.8;
+
+opacity:.9;
+
+max-width:750px;
+
+margin:auto;
+
+}
+
+.botoes{
+
+margin-top:45px;
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:18px 34px;
+
+border-radius:12px;
+
+text-decoration:none;
+
+font-weight:700;
+
+transition:.35s;
+
+}
+
+.btn-primary{
+
+background:#44d9ff;
+
+color:#061425;
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 15px 40px rgba(68,217,255,.35);
+
+}
+
+.btn-outline{
+
+border:2px solid rgba(255,255,255,.3);
+
+color:white;
+
+}
+
+.btn-outline:hover{
+
+background:white;
+
+color:#061425;
+
+}
+
+.preview{
+
+margin-top:70px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border-radius:25px;
+
+padding:40px;
+
+text-align:left;
+
+box-shadow:0 25px 70px rgba(0,0,0,.35);
+
+}
+
+.preview h2{
+
+font-size:34px;
+
+margin-bottom:20px;
+
+}
+
+.preview ul{
+
+list-style:none;
+
+}
+
+.preview li{
+
+margin:18px 0;
+
+font-size:19px;
+
+}
+
+.preview i{
+
+color:#44d9ff;
+
+margin-right:10px;
+
+}
+
+section{
+
+padding:100px 8%;
+
+}
+
+.titulo{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:60px;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+
+gap:30px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+border-radius:20px;
+
+padding:35px;
+
+transition:.35s;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card i{
+
+font-size:42px;
+
+color:#44d9ff;
+
+margin-bottom:20px;
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+
+font-size:23px;
+
+}
+
+.card p{
+
+line-height:1.8;
+
+opacity:.85;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+Finanças <span>Pro</span>
+
+</div>
+
+<nav>
+
+<a href="#">Início</a>
+
+<a href="#funcionalidades">Funcionalidades</a>
+
+<a href="#contato">Contato</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="status">
+
+🟢 DISPONÍVEL PARA VENDA
+
+</div>
+
+<h1>
+
+Controle suas <span>Finanças</span> de forma profissional.
+
+</h1>
+
+<p>
+
+O Finanças Pro é um sistema moderno desenvolvido para empresas e profissionais que desejam organizar receitas, despesas, investimentos e metas financeiras em um único lugar.
+
+</p>
+
+<div class="botoes">
+
+<a href="#funcionalidades" class="btn btn-primary">
+
+Conhecer Recursos
+
+</a>
+
+<a href="#contato" class="btn btn-outline">
+
+Solicitar Orçamento
+
+</a>
+
+</div>
+
+<div class="preview">
+
+<h2>
+
+O que o sistema oferece?
+
+</h2>
+
+<ul>
+
+<li><i class="fa-solid fa-chart-line"></i>Dashboard Inteligente</li>
+
+<li><i class="fa-solid fa-wallet"></i>Controle Financeiro</li>
+
+<li><i class="fa-solid fa-piggy-bank"></i>Investimentos</li>
+
+<li><i class="fa-solid fa-bullseye"></i>Metas Financeiras</li>
+
+<li><i class="fa-solid fa-chart-column"></i>Relatórios Completos</li>
+
+<li><i class="fa-solid fa-lock"></i>Segurança e Organização</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+<section id="funcionalidades">
+
+<h2 class="titulo">
+
+Principais Funcionalidades
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h3>Dashboard Inteligente</h3>
+
+<p>
+
+Visualize receitas, despesas, saldo atual, gráficos e indicadores em um único painel moderno e intuitivo.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-wallet"></i>
+
+<h3>Controle Financeiro</h3>
+
+<p>
+
+Cadastre receitas e despesas rapidamente, mantendo o histórico financeiro sempre organizado.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-piggy-bank"></i>
+
+<h3>Investimentos</h3>
+
+<p>
+
+Acompanhe seus investimentos e tenha uma visão completa da evolução do patrimônio.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-bullseye"></i>
+
+<h3>Metas Financeiras</h3>
+
+<p>
+
+Defina objetivos, acompanhe seu progresso e mantenha o foco nas suas metas.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-file-lines"></i>
+
+<h3>Relatórios</h3>
+
+<p>
+
+Obtenha relatórios completos para facilitar análises e tomadas de decisão.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-lock"></i>
+
+<h3>Segurança</h3>
+
+<p>
+
+Desenvolvido com foco em organização, desempenho e proteção das informações.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">
+
+Por que escolher o Finanças Pro?
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-rocket"></i>
+
+<h3>Interface Moderna</h3>
+
+<p>
+
+Design limpo, elegante e intuitivo, proporcionando uma experiência agradável para qualquer usuário.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-gears"></i>
+
+<h3>Personalizável</h3>
+
+<p>
+
+O sistema pode ser adaptado às necessidades da sua empresa ou do seu negócio.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-headset"></i>
+
+<h3>Suporte</h3>
+
+<p>
+
+Conte com atualizações e melhorias constantes para manter seu sistema sempre moderno.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">
+
+Tecnologias Utilizadas
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-brands fa-html5"></i>
+
+<h3>HTML5</h3>
+
+<p>
+
+Estrutura moderna e organizada.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-brands fa-css3-alt"></i>
+
+<h3>CSS3</h3>
+
+<p>
+
+Interface elegante, responsiva e com visual profissional.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-brands fa-js"></i>
+
+<h3>JavaScript</h3>
+
+<p>
+
+Interatividade, validações e recursos dinâmicos.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-database"></i>
+
+<h3>Banco de Dados</h3>
+
+<p>
+
+Estrutura preparada para armazenamento seguro das informações.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<section id="contato">
+
+<h2 class="titulo">
+
+Solicite um Orçamento
+
+</h2>
+
+<div class="cards">
+
+<div class="card" style="grid-column:1/-1;text-align:center;">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h3>Demonstração Protegida</h3>
+
+<p style="margin-top:15px;">
+
+Para preservar a segurança e o valor comercial do <strong>Finanças Pro</strong>,
+não disponibilizamos uma demonstração pública do sistema.
+
+Caso tenha interesse em adquirir este projeto ou solicitar uma versão personalizada,
+entre em contato para agendar uma apresentação exclusiva.
+
+</p>
+
+<div style="margin-top:35px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;">
+
+<a href="https://wa.me/5593992430205?text=Olá%20Marcos!%20Estou%20interessado%20no%20seu%20produto%20Finanças%20Pro.%20Gostaria%20de%20receber%20mais%20informações%20sobre%20o%20sistema,%20valores%20e%20como%20funciona." class="btn btn-primary">
+
+<i class="fa-brands fa-whatsapp"></i>
+&nbsp;
+Falar no WhatsApp
+
+</a>
+
+<a href="mailto:seuemail@email.com" class="btn btn-outline">
+
+<i class="fa-solid fa-envelope"></i>
+&nbsp;
+Enviar E-mail
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div style="max-width:900px;margin:auto;text-align:center;">
+
+<h2 style="font-size:38px;margin-bottom:20px;">
+
+Finanças <span style="color:#44d9ff;">Pro</span>
+
+</h2>
+
+<p style="opacity:.8;font-size:18px;line-height:1.8;">
+
+Sistema desenvolvido com foco em organização,
+produtividade e gestão financeira.
+
+Ideal para empresas, profissionais e empreendedores
+que desejam mais controle sobre suas finanças.
+
+</p>
+
+<div style="margin-top:40px;">
+
+<a href="projetos.html" class="btn btn-outline">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+&nbsp;
+
+Voltar aos Projetos
+
+</a>
+
+</div>
+
+<hr style="margin:60px 0;border:none;height:1px;background:rgba(255,255,255,.08);">
+
+<p style="opacity:.55;">
+
+© 2026 Marcos Gabriel • Finanças Pro
+
+</p>
+
+</div>
+
+</footer>
+
+</body>
+
+</html>
+<section>
+
+<h2 class="titulo">
+
+Números do Produto
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-layer-group"></i>
+
+<h3>+20 Funcionalidades</h3>
+
+<p>
+
+O sistema reúne diversas ferramentas para tornar a gestão financeira simples, rápida e eficiente.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-mobile-screen-button"></i>
+
+<h3>100% Responsivo</h3>
+
+<p>
+
+Pode ser utilizado em computadores, notebooks, tablets e smartphones.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-bolt"></i>
+
+<h3>Alto Desempenho</h3>
+
+<p>
+
+Desenvolvido para oferecer rapidez, estabilidade e excelente experiência de uso.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">
+
+Ideal para
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-building"></i>
+
+<h3>Empresas</h3>
+
+<p>
+
+Controle financeiro completo para empresas de qualquer porte.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<h3>Profissionais</h3>
+
+<p>
+
+Organize receitas, despesas e investimentos de maneira profissional.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-store"></i>
+
+<h3>Pequenos Negócios</h3>
+
+<p>
+
+Ideal para quem busca praticidade e organização financeira.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section style="padding-top:20px;">
+
+<div style="max-width:900px;margin:auto;text-align:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08);padding:55px;border-radius:25px;backdrop-filter:blur(18px);">
+
+<h2 style="font-size:42px;margin-bottom:25px;">
+
+Pronto para levar sua gestão financeira para outro nível?
+
+</h2>
+
+<p style="font-size:19px;line-height:1.9;opacity:.9;max-width:750px;margin:auto;">
+
+O <strong>Finanças Pro</strong> foi desenvolvido para oferecer uma experiência moderna, intuitiva e eficiente, ajudando empresas e profissionais a terem total controle sobre suas finanças.
+
+</p>
+
+<div style="margin-top:40px;">
+
+<a href="#contato" class="btn btn-primary">
+
+Solicitar Apresentação
+
+</a>
+
+</div>
+
+</div>
+
+</section>
